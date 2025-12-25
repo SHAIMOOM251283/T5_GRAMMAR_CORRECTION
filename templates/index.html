@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>T5 Grammar Correction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<img src="{{ url_for('static', filename='images/LOGO_6.png') }}"
+    alt="T5 Grammar Correction Logo"
+    class="app-logo">
+
+<div class="container">
+    <p class="subtitle">Powered by T5 Transformer</p>
+
+    <textarea id="inputText" placeholder="Enter text with grammatical errors..."></textarea>
+
+    <button onclick="correctGrammar()">Correct Grammar</button>
+
+    <div class="output">
+        <h3>Corrected Text</h3>
+        <p id="outputText"></p>
+        <button id="copyBtn" onclick="copyCorrectedText()">Copy Corrected Text</button>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
